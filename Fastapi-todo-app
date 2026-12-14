@@ -18,7 +18,7 @@ def todo_app():
 def add_todo(todo: Todo):
     todo_list.append(todo)
     return{
-        "message": "api added successfullyt"
+        "message": "api added successfully"
     }
 @app.delete("/todos/{todo_id}")
 def delete_todo(todo_id: int):
